@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bianca Santos da Silva">
+    <title>Bianca, sem manual de instruções</title>
+
+    <style>
+        body {
+            background-image: url("gatitos.jpg");
+            background-position: center;
+            background-color: rgb(235, 230, 245);
+            max-width: 1050px;
+            margin: 25px auto;
+            padding: 25px;
+            background-color: rgb(250, 247, 255);
+            border: 3px solid rgb(160, 130, 195);
+            border-radius: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(19, 3, 54);
+        }
+
+        header {
+            background-color: rgb(60, 0, 128);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+        header h1, header p {
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 15px;
+            margin-top: 15px;
+            background-color: rgb(90, 35, 150);
+            border-radius: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border: 2px solid rgb(160, 130, 195);
+            border-radius: 8px;
+            transition: 1s;
+        }
+
+        nav a:visited {
+            color: rgb(230, 215, 250);
+        }
+
+        nav a:hover {
+            background-color: rgb(130, 85, 190);
+            color: white;
+        }
+
+        nav a:active {
+            background-color: rgb(40, 0, 90);
+        }
+
+        h1, h2, h3 {
+            color: rgb(60, 0, 128);
+        }
+
+        .secao {
+            background-color: white;
+            padding: 22px;
+            margin: 20px 0;
+            border: 2px solid rgb(190, 170, 215);
+            border-radius: 12px;
+        }
+
+        h2 {
+            border-bottom: 2px solid rgb(190, 170, 215);
+            padding-bottom: 8px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .lista {
+            padding-left: 25px;
+            line-height: 1.8;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .card {
+            width: 270px;
+            padding: 15px;
+            background-color: rgb(240, 235, 250);
+            border: 2px solid rgb(190, 170, 215);
+            border-radius: 10px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+
+        .galeria img {
+            width: 220px;
+            max-width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border: 3px solid rgb(190, 170, 215);
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+        .galeria img:hover {
+        transform: scale(1.1);
+        }
+        .galeria img:hover, .card:hover {
+            border-color: rgb(96, 62, 151);
+        }
+
+        .rodape {
+            padding: 15px;
+            margin-top: 20px;
+            background-color: rgb(60, 0, 128);
+            color: white;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .rodape p {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bianca, sem manual de instruções</h1>
+        <p><i>Um pouco de tudo, porque escolher uma coisa só seria muito difícil.</i></p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="hobby.html">Hobbies</a>
+        <a href="culinaria.html">Culinária</a>
+        <a href="planos.html">Planos</a>
+    </nav>
+
+    <main>
+
+        <section class="secao">
+            <h2>Sobre mim</h2>
+
+            <p>
+                Oi! Eu sou a Bianca. Tenho 16 anos, sou corajosa, independente e realista.
+                Sou uma pessoa prática, embora a preguiça às vezes tente assumir o
+                controle da situação. Felizmente, também tenho força de vontade — só
+                depende do dia, da tarefa e da minha disposição para existir produtivamente.
+            </p>
+
+            <p>
+                Sou eclética, gosto de várias coisas diferentes e nem sempre sou a pessoa
+                mais fácil de lidar e entender. Pelo menos, prometo ser uma pessoa fiel e
+                compreensiva. Meu intelecto é uma das coisas de que mais gosto em mim,
+                então conversas interessantes sempre têm seu valor.
+            </p>
+        </section>
+
+        <section class="secao">
+            <h2>Algumas coisas sobre mim</h2>
+
+            <ul class="lista">
+                <li>Minha personalidade: independente, realista e um pouco imprevisível.</li>
+                <li>Meu livro favorito: Como Usar uma Coroa, da Bella Lee.</li>
+                <li>Meu desenho favorito: Helluva Boss.</li>
+                <li>Meus hobbies: ouvir música, pintar, ler, assistir a desenhos e fazer compras.</li>
+                <li>Meus esportes favoritos: natação e handebol.</li>
+                <li>Minha época favorita: Carnaval!</li>
+                <li>Minha cor favorita: roxo.</li>
+            </ul>
+        </section>
+
+        <section class="secao">
+            <h2>Os verdadeiros donos da casa</h2>
+
+            <p>
+                Moro com a minha mãe e dois gatos, Max e Pipoca. Na prática,
+                nós provavelmente só moramos no território deles.
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Max</h3>
+                    <p>
+                        Preto e branco, meio chatinho e dono de um barulhinho
+                        muito fofo quando vê algum bichinho. Uma combinação
+                        curiosa de mau humor e fofura.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Pipoca</h3>
+                    <p>
+                        Branco, com aquele tom de quem já viveu aventuras
+                        demais, passa mais tempo na rua do que em casa e é
+                        completamente movido a comida. Quando deita em cima
+                        de alguém, fica amassando pãozinho, fofo!
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao">
+            <h2>Um pouco sobre meus sonhos</h2>
+
+            <p>
+                Gosto da ideia de conhecer diferentes países, culturas e
+                idiomas. Quero viajar muito, aprender coisas novas e, quem
+                sabe, escrever um ou dois livros algum dia.
+            </p>
+
+            <p>
+                Profissionalmente, meu grande sonho seria ser piloto de avião
+                de linha aérea. Também considero cursar Engenharia. Ainda
+                tenho caminhos para descobrir, mas uma coisa é certa: quero
+                construir meu futuro e conhecer o máximo possível do mundo.
+            </p>
+        </section>
+
+        <section class="secao">
+            <h2>Enfim...</h2>
+
+            <p>
+                Este blog é um espaço para reunir um pouco de tudo que faz
+                parte de mim: meus gostos, minhas opiniões, meus interesses
+                e meus planos. Não existe uma categoria única que me defina,
+                então resolvi criar um lugar onde todas elas possam coexistir.
+            </p>
+
+            <p>
+                Sinta-se à vontade para explorar. Só não espere encontrar
+                uma personalidade perfeitamente organizada — nem eu
+                consegui isso ainda.
+            </p>
+        </section>
+
+        <section class="secao galeria">
+            <h2>Galeria</h2>
+
+            <div class="cards">
+                <img src="gats.jpg" alt="Gato Max e Pipoca" title="Max e Pipoca">
+                <img src="bibliotela.jpg" alt="Livros em uma biblioteca" title="Leitura">
+                <img src="hell.jpg" alt="Imagem de Helluva Boss" title="Helluva Boss">
+                <img src="viagem.jpg" alt="Paisagem de viagem" title="Viagens">
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>© 2026 - Bianca | Um pouco de tudo, do meu jeito. 💜</p>
+    </footer>
+
+</body>
+</html>
